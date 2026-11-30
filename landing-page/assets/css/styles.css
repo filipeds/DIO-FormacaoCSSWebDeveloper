@@ -1,0 +1,182 @@
+/* Cores e medidas repetidas ficam em variáveis */
+:root {
+  --azul: #33a8db;
+  --azul-escuro: #1472b7;
+  --linha: rgba(51, 168, 219, 0.5);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+  line-height: 1.4;
+  color: #fff;
+  background-color: #000;
+}
+
+img {
+  max-width: 100%;
+}
+
+h2 {
+  margin-bottom: 1.5rem;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--azul);
+}
+
+/* ---------- Banner ---------- */
+.banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 600px;
+  padding: 3.75rem 1rem;
+  border-bottom: 1px solid var(--linha);
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(51, 168, 219, 0.2), rgba(0, 0, 0, 0.6)),
+    url("../images/banner.png") center / cover no-repeat;
+}
+
+.banner-content {
+  max-width: 37.5rem;
+  text-align: center;
+}
+
+.logo {
+  width: 16rem;
+  aspect-ratio: 1;
+  margin: 0 auto 1rem;
+  padding: 1rem;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Texto em gradiente: o fundo é recortado no formato das letras */
+.banner h1 {
+  font-size: clamp(1.75rem, 6vw, 2.5rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  background: linear-gradient(var(--azul), var(--azul-escuro));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.banner p {
+  margin: 1rem 0 1.5rem;
+  font-size: 1.25rem;
+}
+
+.banner button {
+  padding: 1rem 2rem;
+  font: 700 1rem "Raleway", sans-serif;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--azul);
+  background: transparent;
+  border: 2px solid var(--azul);
+  border-radius: 2rem;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.banner button:hover,
+.banner button:focus-visible {
+  color: #000;
+  background-color: var(--azul);
+}
+
+/* ---------- Seções de texto ---------- */
+#course-content,
+#professional-challenges {
+  max-width: 50rem;
+  margin: 6.25rem auto;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.modules-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.module {
+  width: 100%;
+  max-width: 33rem;
+  padding: 1rem;
+  background-color: #252525;
+  border: 1px solid var(--azul);
+  border-radius: 100px;
+  box-shadow: inset -5px 6px 8px rgba(0, 0, 0, 0.7);
+}
+
+.module span {
+  color: var(--azul);
+}
+
+/* ---------- Faixa com imagem fixa ---------- */
+#transform-world {
+  display: flex;
+  align-items: center;
+  min-height: 35rem;
+  padding: 2rem clamp(1rem, 12vw, 12.5rem);
+  border-block: 1px solid var(--linha);
+  background: url("../images/woman-code.jpg") center / cover no-repeat;
+}
+
+#transform-world p {
+  max-width: 16rem;
+  font-size: 2.5rem;
+  font-weight: 900;
+  text-transform: lowercase;
+  text-shadow: 3px 2px var(--azul);
+}
+
+/* O efeito de fundo fixo só em telas grandes: no celular ele costuma falhar */
+@media (min-width: 62rem) {
+  #transform-world {
+    background-attachment: fixed;
+  }
+}
+
+#professional-challenges img {
+  margin: 2rem 0;
+}
+
+/* ---------- Rodapé ---------- */
+footer {
+  padding: 3.75rem 1rem;
+  text-align: center;
+  border-top: 1px solid var(--linha);
+  background: linear-gradient(transparent, rgba(51, 168, 219, 0.2));
+}
+
+.dio-logo {
+  width: 18.75rem;
+  margin-bottom: 0.5rem;
+}
+
+footer a {
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--azul);
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
