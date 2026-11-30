@@ -7,19 +7,43 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <nav class="topo"><strong>StreamMax</strong><div><a href="#catalogo">Catálogo</a><a href="#planos">Planos</a><a class="botao" href="#planos">Entrar</a></div></nav>
   <header class="heroi">
-    <h1>StreamMax</h1>
-    <p>Histórias que valem a maratona.</p>
-    <a class="botao" href="#catalogo">Assine agora</a>
+    <h1>Histórias que valem a maratona</h1>
+    <p>Séries, filmes e documentários em um só lugar.</p>
+    <a class="botao" href="#planos">Assine agora</a>
   </header>
-  <main id="catalogo">
-    <h2>Em alta</h2>
-    <ul class="catalogo">
-      <li tabindex="0">Horizonte</li>
-      <li tabindex="0">A Última Torre</li>
-      <li tabindex="0">Maré Alta</li>
-      <li tabindex="0">Código Zero</li>
-    </ul>
+  <main>
+    <section id="catalogo">
+      <h2>Em alta</h2>
+      <div class="carrossel">
+        <ul class="trilho">
+        <li tabindex="0">Horizonte</li>
+        <li tabindex="0">A Última Torre</li>
+        <li tabindex="0">Maré Alta</li>
+        <li tabindex="0">Código Zero</li>
+        <li tabindex="0">Cidade de Vidro</li>
+        <li tabindex="0">O Farol</li>
+        </ul>
+        <ul class="trilho" aria-hidden="true">
+        <li>Horizonte</li>
+        <li>A Última Torre</li>
+        <li>Maré Alta</li>
+        <li>Código Zero</li>
+        <li>Cidade de Vidro</li>
+        <li>O Farol</li>
+        </ul>
+      </div>
+    </section>
+    <section id="planos">
+      <h2>Escolha seu plano</h2>
+      <div class="planos">
+        <article><h3>Básico</h3><p class="preco">R$ 19,90</p><p>1 tela em HD</p><a class="botao" href="#">Escolher</a></article>
+        <article class="popular"><h3>Padrão</h3><p class="preco">R$ 29,90</p><p>2 telas em Full HD</p><a class="botao" href="#">Escolher</a></article>
+        <article><h3>Premium</h3><p class="preco">R$ 44,90</p><p>4 telas em 4K</p><a class="botao" href="#">Escolher</a></article>
+      </div>
+    </section>
   </main>
+  <footer>Projeto de estudo · preços fictícios</footer>
 </body>
 </html>
