@@ -1,13 +1,22 @@
 :root { --fundo: #faf6f0; --texto: #2b1d14; --acento: #a4501f; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
 body { font-family: system-ui, sans-serif; background: var(--fundo); color: var(--texto); line-height: 1.5; }
 a { color: inherit; }
-.topo, footer { padding: 1rem 5%; }
-.topo nav { float: right; }
-.topo nav a { margin-left: 1rem; }
-.destaque { text-align: center; padding: 5rem 5%; background: #f0e2d0; }
-.destaque h1 { font-size: clamp(1.8rem, 5vw, 3rem); margin-bottom: 1rem; }
+.topo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; padding: 1rem 5%; }
+.topo nav { display: flex; gap: 1rem; }
+.destaque { display: flex; flex-wrap: wrap-reverse; align-items: center; justify-content: center; gap: 3rem; padding: 4rem 5%; background: #f0e2d0; }
+.destaque > div:first-child { flex: 1 1 18rem; max-width: 32rem; }
+.destaque h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; margin-bottom: 1rem; }
+.ilustracao { display: grid; place-items: center; width: 14rem; aspect-ratio: 1; border-radius: 50%; background: var(--acento); font-size: 6rem; }
 .botao { display: inline-block; margin-top: 1.5rem; padding: .75rem 1.5rem; border-radius: 2rem; background: var(--acento); color: #fff; text-decoration: none; }
-.produtos { max-width: 60rem; margin: 0 auto; padding: 3rem 5%; }
-.produtos article { background: #fff; border-radius: .75rem; padding: 1.5rem; margin-bottom: 1rem; }
-footer { text-align: center; }
+.secao { max-width: 60rem; margin: 0 auto; padding: 3rem 5%; }
+.secao > h2 { margin-bottom: 1rem; }
+.produtos { display: flex; flex-wrap: wrap; gap: 1rem; }
+.produtos article { flex: 1 1 14rem; background: #fff; border-radius: .75rem; padding: 1rem; }
+.foto { display: grid; place-items: center; aspect-ratio: 4 / 3; border-radius: .5rem; margin-bottom: .75rem; font-size: 3rem; }
+.classico { background: #d9b99b; }
+.frutado { background: #e8b4b4; }
+.intenso { background: #8c6a5a; }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2rem; padding: 2.5rem 5%; background: var(--texto); color: var(--fundo); }
+footer h2 { font-size: 1rem; }
