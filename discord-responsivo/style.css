@@ -1,5 +1,5 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: system-ui, sans-serif; color: #23272a; line-height: 1.5; }
+body { font-family: system-ui, sans-serif; background: #fff; color: #23272a; line-height: 1.5; }
 a { color: inherit; text-decoration: none; }
 .topo { display: flex; justify-content: space-between; align-items: center; padding: 1rem 5%; background: #404eed; color: #fff; }
 .links { display: none; gap: 2rem; }
