@@ -38,3 +38,4 @@ main { flex: 1; min-width: 0; }
   .menu a span { display: block; margin: 0; font-size: 1.1rem; }
   main { padding-bottom: 4.5rem; }
 }
+.filtros { scrollbar-width: none; } .filtros button { white-space: nowrap; }
