@@ -1,0 +1,16 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #0b0014; color: #fff; }
+.heroi { display: grid; place-content: center; justify-items: center; gap: 1rem; min-height: 70vh; padding: 2rem; text-align: center; background: linear-gradient(120deg, #0b0014, #4b0f8c, #1f1fbf, #0b0014); background-size: 300% 300%; animation: fundo 12s ease infinite; }
+.heroi > * { animation: surgir .8s ease both; }
+.heroi p { animation-delay: .2s; }
+.heroi a { animation-delay: .4s; }
+h1 { font-size: clamp(2.5rem, 10vw, 5rem); }
+.botao { padding: .9rem 2rem; border-radius: 2rem; background: #fff; color: #2a0a57; font-weight: 700; text-decoration: none; transition: scale .2s, box-shadow .2s; }
+.botao:hover, .botao:focus-visible { scale: 1.06; box-shadow: 0 0 1.5rem #a970ff; }
+main { padding: 2rem 5%; }
+.catalogo { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1rem; margin-top: 1rem; list-style: none; }
+.catalogo li { display: flex; align-items: flex-end; aspect-ratio: 2 / 3; padding: 1rem; border-radius: .75rem; background: linear-gradient(#4b0f8c, #14002b); transition: transform .3s, box-shadow .3s; }
+.catalogo li:hover, .catalogo li:focus-visible { transform: translateY(-.5rem) scale(1.03); box-shadow: 0 1rem 2rem #0009; }
+@keyframes fundo { 0%, 100% { background-position: 0 50%; } 50% { background-position: 100% 50%; } }
+@keyframes surgir { from { opacity: 0; translate: 0 1.5rem; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
