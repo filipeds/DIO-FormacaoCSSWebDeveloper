@@ -7,18 +7,28 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topo"><strong>▶ VideoTube</strong><input type="search" placeholder="Pesquisar" aria-label="Pesquisar"><span class="avatar"></span></header>
+  <header class="topo">
+    <div class="marca"><span aria-hidden="true">☰</span><strong><b>▶</b> VideoTube</strong></div>
+    <form class="busca" role="search"><input type="search" placeholder="Pesquisar" aria-label="Pesquisar"><button type="button" aria-label="Buscar">🔍</button></form>
+    <div class="acoes"><span aria-hidden="true">🔔</span><span class="avatar"></span></div>
+  </header>
   <div class="corpo">
-    <nav class="menu"><a href="#">Início</a><a href="#">Shorts</a><a href="#">Inscrições</a><a href="#">Biblioteca</a></nav>
-    <main class="lista">
-      <article class="video"><div class="thumb"></div><div class="info"><span class="avatar"></span><div><h3>Aula de CSS #1</h3><p>Canal de Estudos · 3 mil visualizações</p></div></div></article>
-      <article class="video"><div class="thumb"></div><div class="info"><span class="avatar"></span><div><h3>Aula de CSS #2</h3><p>Canal de Estudos · 6 mil visualizações</p></div></div></article>
-      <article class="video"><div class="thumb"></div><div class="info"><span class="avatar"></span><div><h3>Aula de CSS #3</h3><p>Canal de Estudos · 9 mil visualizações</p></div></div></article>
-      <article class="video"><div class="thumb"></div><div class="info"><span class="avatar"></span><div><h3>Aula de CSS #4</h3><p>Canal de Estudos · 12 mil visualizações</p></div></div></article>
-      <article class="video"><div class="thumb"></div><div class="info"><span class="avatar"></span><div><h3>Aula de CSS #5</h3><p>Canal de Estudos · 15 mil visualizações</p></div></div></article>
-      <article class="video"><div class="thumb"></div><div class="info"><span class="avatar"></span><div><h3>Aula de CSS #6</h3><p>Canal de Estudos · 18 mil visualizações</p></div></div></article>
-      <article class="video"><div class="thumb"></div><div class="info"><span class="avatar"></span><div><h3>Aula de CSS #7</h3><p>Canal de Estudos · 21 mil visualizações</p></div></div></article>
-      <article class="video"><div class="thumb"></div><div class="info"><span class="avatar"></span><div><h3>Aula de CSS #8</h3><p>Canal de Estudos · 24 mil visualizações</p></div></div></article>
+    <nav class="menu">
+      <a href="#" class="ativo"><span>🏠</span>Início</a><a href="#"><span>⚡</span>Shorts</a><a href="#"><span>📺</span>Inscrições</a><a href="#"><span>📚</span>Biblioteca</a>
+    </nav>
+    <main>
+      <div class="filtros"><button class="ativo">Tudo</button><button>CSS</button><button>HTML</button><button>Programação</button><button>Música</button><button>Ao vivo</button></div>
+      <div class="lista">
+        <article class="video"><div class="thumb c1"><span>8:05</span></div><div class="info"><span class="avatar"></span><div><h3>Flexbox na prática</h3><p>Canal de Estudos</p><p>3 mil visualizações · há 2 dias</p></div></div></article>
+        <article class="video"><div class="thumb c2"><span>9:10</span></div><div class="info"><span class="avatar"></span><div><h3>Grid sem mistério</h3><p>Canal de Estudos</p><p>6 mil visualizações · há 3 dias</p></div></div></article>
+        <article class="video"><div class="thumb c0"><span>10:15</span></div><div class="info"><span class="avatar"></span><div><h3>Seletores CSS</h3><p>Canal de Estudos</p><p>9 mil visualizações · há 4 dias</p></div></div></article>
+        <article class="video"><div class="thumb c1"><span>11:20</span></div><div class="info"><span class="avatar"></span><div><h3>Unidades de medida</h3><p>Canal de Estudos</p><p>12 mil visualizações · há 5 dias</p></div></div></article>
+        <article class="video"><div class="thumb c2"><span>12:25</span></div><div class="info"><span class="avatar"></span><div><h3>Responsividade</h3><p>Canal de Estudos</p><p>15 mil visualizações · há 6 dias</p></div></div></article>
+        <article class="video"><div class="thumb c0"><span>13:30</span></div><div class="info"><span class="avatar"></span><div><h3>Animações com keyframes</h3><p>Canal de Estudos</p><p>18 mil visualizações · há 7 dias</p></div></div></article>
+        <article class="video"><div class="thumb c1"><span>14:35</span></div><div class="info"><span class="avatar"></span><div><h3>Pseudo-classes</h3><p>Canal de Estudos</p><p>21 mil visualizações · há 8 dias</p></div></div></article>
+        <article class="video"><div class="thumb c2"><span>15:40</span></div><div class="info"><span class="avatar"></span><div><h3>Variáveis CSS</h3><p>Canal de Estudos</p><p>24 mil visualizações · há 9 dias</p></div></div></article>
+        <article class="video"><div class="thumb c0"><span>16:45</span></div><div class="info"><span class="avatar"></span><div><h3>Box model</h3><p>Canal de Estudos</p><p>27 mil visualizações · há 10 dias</p></div></div></article>
+      </div>
     </main>
   </div>
 </body>
